@@ -58,6 +58,15 @@ COLLECTOR_MODULE_PATH mount); CI runs gitleaks + path blacklist so no agent
 can accidentally commit cookies/data/raw/scrapers. The two sides couple only
 through the Ingestion Contract (JSONL / Parquet schema in schema/).
 
+## Sources
+Three discourse layers + sentinel (see docs/SOURCES.md): A grassroots
+(YouTube/5ch/Hatena/note comments, mood coding), B media & commentary
+(editorials, magazines, web media; frame/claim coding), C institutional
+(academia, government surveys/white papers, think tanks, VC theses;
+category/budget coding). Unlike the Douyin-only reference project, Japan's
+open information environment makes B and C first-class primary sources.
+Layers keep separate denominators; cross-layer timing is a core output.
+
 ## Current state (2026-12-26)
 - Local collector exists (yt-dlp, 46-channel registry); pilot collected
   245 videos / 22,052 comments into local SQLite, prefiltered 14,069,
