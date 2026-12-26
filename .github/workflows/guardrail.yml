@@ -1,0 +1,13 @@
+name: guardrail
+on: [push, pull_request]
+jobs:
+  no-secrets-no-raw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: path blacklist
+        run: |
+          bad=$(git ls-files | grep -E '(^data/|\.db$|cookies|collectors/local/|^sentinel/|\.env)' || true)
+          if [ -n "$bad" ]; then echo "Forbidden paths committed:"; echo "$bad"; exit 1; fi
+      - uses: gitleaks/gitleaks-action@v2
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }

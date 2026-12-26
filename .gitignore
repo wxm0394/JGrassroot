@@ -1,0 +1,11 @@
+# 永不上 GitHub：真实采集器、原始语料、密钥、哨兵脚本、风控日志
+data/
+*.db
+*.sqlite*
+.env*
+cookies*
+*token*
+collectors/local/
+sentinel/
+logs/
+__pycache__/

@@ -1,0 +1,11 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"raw_items ingestion contract v1",
+ "type":"object","required":["source","external_id","fetched_at","text_raw","batch_id"],
+ "properties":{
+  "source":{"type":"string","examples":["youtube","5ch_archive","hatena_rss"]},
+  "external_id":{"type":"string"},"thread_id":{"type":["string","null"]},
+  "parent_id":{"type":["string","null"]},
+  "published_at":{"type":["string","null"],"format":"date-time"},
+  "fetched_at":{"type":"string","format":"date-time"},
+  "text_raw":{"type":"string"},"meta_json":{"type":"object"},
+  "cohort_type":{"type":["string","null"],"description":"抽样队列/层标识，如 work/decline"},
+  "batch_id":{"type":"string"}}}
