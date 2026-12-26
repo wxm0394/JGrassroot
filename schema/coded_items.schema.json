@@ -7,5 +7,5 @@
   "attribution":{"type":"string"},
   "action_intent":{"enum":["吐槽","求助","逃避","动员","其他"]},
   "sarcasm_flag":{"type":"boolean"},
-  "evidence_span":{"type":"string","description":"引用原句，必须是 text_raw 子串"},
+  "evidence_span":{"type":"string","description":"quoted source sentence; must be a substring of text_raw"},
   "model":{"type":"string"},"confidence":{"type":["number","null"]}}}

@@ -7,5 +7,5 @@
   "published_at":{"type":["string","null"],"format":"date-time"},
   "fetched_at":{"type":"string","format":"date-time"},
   "text_raw":{"type":"string"},"meta_json":{"type":"object"},
-  "cohort_type":{"type":["string","null"],"description":"抽样队列/层标识，如 work/decline"},
+  "cohort_type":{"type":["string","null"],"description":"sampling cohort/layer id, e.g. work/decline"},
   "batch_id":{"type":"string"}}}

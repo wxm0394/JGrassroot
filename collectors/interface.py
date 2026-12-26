@@ -1,4 +1,5 @@
-"""采集器插件接口（安全核心仓只放接口与 mock，真实实现留本地挂载）。"""
+"""Collector plugin interface. This repo holds the interface and mocks only;
+real implementations stay local and mount via entry point / COLLECTOR_MODULE_PATH."""
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
 from typing import Iterator, Optional
@@ -17,8 +18,8 @@ class RawItem:
     cohort_type: Optional[str] = None
 
 class Collector(ABC):
-    """真实采集器在本地实现本接口，经 entry point 或 COLLECTOR_MODULE_PATH 挂载。
-    只负责产出 RawItem 并写 raw_items + 插入 jobs，不调 LLM、不写业务逻辑。"""
+    """Local collectors implement this interface. They only emit RawItems into
+    raw_items and insert job rows: no LLM calls, no business logic."""
     source: str
     @abstractmethod
     def collect(self, batch_id: str) -> Iterator[RawItem]: ...

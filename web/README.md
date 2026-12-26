@@ -1,3 +1,4 @@
 # web
-TypeScript + React + Vite。云图点层 deck.gl/PixiJS（WebGL），时间序列 ECharts。
-只读静态聚合产物或脱敏 API，不直连原始语料库。
+TypeScript + React + Vite. Cloud-map point layer deck.gl/PixiJS (WebGL),
+time series ECharts. Reads static aggregates or a de-identified API only;
+never connects to the raw corpus store.
