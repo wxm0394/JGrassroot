@@ -1,0 +1,134 @@
+# Axis B: folk clusters. 42 clusters, single-label, folk-phrase names (Japanese).
+# Source: LLM open-coding draft v0 normalized taxonomy; human review of names/
+# boundaries/merges required before full coding. Counts = calibration sample (n=500),
+# which was model-generated coding, not a human gold standard.
+axis: folk_cluster
+cardinality: single
+human_review: required
+clusters:
+  - id: c01
+    name_ja: "推し・動画への感謝と応援"
+    calibration_count: 71
+  - id: c02
+    name_ja: "政治家は国民のことなんて考えてない"
+    calibration_count: 35
+  - id: c03
+    name_ja: "ただの感想・日常のつぶやき"
+    calibration_count: 34
+  - id: c04
+    name_ja: "動画が勉強になる・ありがとう"
+    calibration_count: 31
+  - id: c05
+    name_ja: "マスゴミ・偏向報道にうんざり"
+    calibration_count: 31
+  - id: c06
+    name_ja: "自分の生活を整えて前向きに"
+    calibration_count: 24
+  - id: c07
+    name_ja: "女は自分勝手で他責・信用できない"
+    calibration_count: 17
+  - id: c08
+    name_ja: "田舎・無職でも何とか生きていける"
+    calibration_count: 15
+  - id: c09
+    name_ja: "フェミとは話が通じない・女離れ"
+    calibration_count: 14
+  - id: c10
+    name_ja: "結婚・恋愛がうまくいかない"
+    calibration_count: 14
+  - id: c11
+    name_ja: "財務省・政府が日本を潰してる"
+    calibration_count: 13
+  - id: c12
+    name_ja: "税金で搾り取られてる"
+    calibration_count: 13
+  - id: c13
+    name_ja: "会社・上司が人を潰す"
+    calibration_count: 13
+  - id: c14
+    name_ja: "事実を確かめたい・ツッコミ"
+    calibration_count: 13
+  - id: c15
+    name_ja: "将来が不安で絶望する"
+    calibration_count: 12
+  - id: c16
+    name_ja: "仕事ができない奴・現場の負担"
+    calibration_count: 12
+  - id: c17
+    name_ja: "育児は思い通りにいかない"
+    calibration_count: 12
+  - id: c18
+    name_ja: "お金は自分で守るしかない"
+    calibration_count: 10
+  - id: c19
+    name_ja: "自分は無能で救われない・孤独"
+    calibration_count: 9
+  - id: c20
+    name_ja: "世の中・常識がおかしい"
+    calibration_count: 9
+  - id: c21
+    name_ja: "外国・移民が怖い、信用できない"
+    calibration_count: 9
+  - id: c22
+    name_ja: "投資で将来に備えるしかない"
+    calibration_count: 8
+  - id: c23
+    name_ja: "自己責任だろ・転職しろ"
+    calibration_count: 8
+  - id: c24
+    name_ja: "自民・高市への期待と擁護"
+    calibration_count: 7
+  - id: c25
+    name_ja: "勉強できても人生うまくいかない"
+    calibration_count: 7
+  - id: c26
+    name_ja: "日本は衰退してる・もう強くない"
+    calibration_count: 6
+  - id: c27
+    name_ja: "新人・若者の方が得してる"
+    calibration_count: 5
+  - id: c28
+    name_ja: "小さな楽しみで乗り切る"
+    calibration_count: 5
+  - id: c29
+    name_ja: "選挙・対話で変えたい"
+    calibration_count: 5
+  - id: c30
+    name_ja: "日本はまだマシ・大丈夫"
+    calibration_count: 5
+  - id: c31
+    name_ja: "陰謀論・SNSが怖い"
+    calibration_count: 4
+  - id: c32
+    name_ja: "自民党は増税しか考えてない"
+    calibration_count: 4
+  - id: c33
+    name_ja: "宗教・信仰への複雑な気持ち"
+    calibration_count: 3
+  - id: c34
+    name_ja: "若者と年寄り、どっちがまともか"
+    calibration_count: 3
+  - id: c35
+    name_ja: "AIに仕事を奪われていく"
+    calibration_count: 3
+  - id: c36
+    name_ja: "家族ができて人生が変わる"
+    calibration_count: 3
+  - id: c37
+    name_ja: "生まれ・親ガチャで決まる"
+    calibration_count: 3
+  - id: c38
+    name_ja: "就活・社会人になるのが怖い"
+    calibration_count: 3
+  - id: c39
+    name_ja: "氷河期世代は使い潰された"
+    calibration_count: 2
+  - id: c40
+    name_ja: "戦争は結局どう終わるのか"
+    calibration_count: 2
+  - id: c41
+    name_ja: "賃金を上げないから人が来ない"
+    calibration_count: 2
+  - id: c42
+    name_ja: "体を壊さないで心配だ"
+    calibration_count: 1

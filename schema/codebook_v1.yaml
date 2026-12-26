@@ -1,0 +1,18 @@
+schema_version: "1.0"
+# Dual-axis codebook. Axis A (emotion_function, 13) and Axis B
+# (folk_cluster, 42) measure different things; do not force convergence.
+fields:
+  emotion_function: {type: enum, cardinality: single, source: emotion_function.yaml}
+  folk_cluster: {type: enum, cardinality: single, source: folk_cluster.yaml, human_review: required}
+  stance: {type: enum, values: [criticism, supportive, passive_acceptance, uncertain], rules: coding_rules.yaml}
+  attribution:
+    type: list_of_pairs
+    categories: [government_institution, media_politicians, company_boss,
+      gender_spouse, family_parents, generation, foreign_people, self,
+      fate_era, social_climate, creator_channel, none]
+    roles: [evaluated_target, causal_source, influence_source]
+  action_intent: {type: enum, values: [venting, help_seeking, avoidance, mobilization, other, none]}
+  sarcasm_flag: {type: enum, values: [yes, no, ambiguous]}
+  evidence_span: {type: string}
+  representative: {type: boolean}
+  analytic_layer: {type: enum, values: [substantive, interaction_background, ambiguous]}

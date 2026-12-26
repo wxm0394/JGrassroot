@@ -1,0 +1,38 @@
+# Axis A: emotion / expressive function. 13 categories, single-label.
+# Source: human codebook definitions (2026-12-26 sample sheet).
+# NOTE: the 500-item calibration set was model-generated coding, NOT an
+# independent human gold standard. Reliability must come from the blind test.
+axis: emotion_function
+cardinality: single
+categories:
+  - id: anger_condemnation
+    definition: Strong blame, anger, accusation, demands for accountability or punishment.
+  - id: dissatisfaction_disappointment
+    definition: Negative evaluation, disappointment, annoyance or complaint below clear anger.
+  - id: anxiety_worry
+    definition: Worry, unease, fear, helplessness, concern about future risk.
+  - id: empathy_encouragement
+    definition: Sympathy, comfort, encouragement, blessing, companionship/support.
+  - id: gratitude_praise
+    definition: Thanks, praise, recognition of content quality, gratitude.
+  - id: agreement_support
+    definition: Explicit agreement with a view, policy, advice or practice.
+  - id: affection_closeness
+    definition: Liking for creator/person/pet/content, everyday closeness.
+  - id: humor_teasing
+    definition: Jokes, parody, irony, wordplay, light teasing.
+  - id: inquiry_question
+    definition: Main function is asking, verifying, requesting explanation or advice.
+  - id: experience_advice
+    definition: Sharing personal experience, practical advice or how-to.
+  - id: rational_discussion
+    definition: Analysis, explanation, comparison, added evidence, conditional judgment.
+  - id: neutral_narration
+    definition: Factual retelling, personal update, information statement; weak emotion/evaluation.
+  - id: suspicion_vigilance
+    definition: Distrust, questioning credibility, risk warnings, vigilance.
+rules:
+  - Code the single most prominent emotion/function; no multi-label.
+  - Do not infer stance from like counts; do not treat layer as emotion;
+    do not attribute the video title's view to the commenter;
+    do not rewrite a commenter's speculation as fact.

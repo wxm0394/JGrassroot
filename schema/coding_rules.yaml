@@ -1,0 +1,57 @@
+# Stance / attribution / sarcasm / analytic-layer rules (codebook v1)
+stance:
+  values: [criticism, supportive, passive_acceptance, uncertain]
+  definition: >-
+    The commenter's stance toward the issue it responds to. "supportive"
+    means the commenter endorses/supports; it is NOT the researcher judging
+    the claim objectively reasonable.
+  evidence_threshold:
+    uncertain: pure interaction/greeting; mere question; mixed attitude with
+      no dominant stance; unclear target; insufficient context
+    criticism: explicit opposition, negation, blame, exposure, rhetorical challenge
+    supportive: explicit endorsement/support of a view or practice;
+      forward-looking coping, positive action frame, small-joys framing
+    passive_acceptance: explicit resignation/helpless endurance with NO
+      accountability demand and NO positive action frame
+attribution:
+  type: list_of_pairs   # each entry: {category, role}
+  categories: [government_institution, media_politicians, company_boss,
+    gender_spouse, family_parents, generation, foreign_people, self,
+    fate_era, social_climate, creator_channel, none]
+  roles:
+    evaluated_target: who/what is being evaluated
+    causal_source: who/what is blamed as cause/responsible
+    influence_source: who/what influenced the situation or the commenter
+  rules:
+    - Evaluated target and causal source are different slots; never merge.
+      Example: "this channel just manufactures anxiety because media amplify
+      conflict" -> creator_channel/evaluated_target + media_politicians/causal_source.
+    - Multiple entries allowed. Use category none only when no object at all.
+action_intent:
+  values: [venting, help_seeking, avoidance, mobilization, other, none]
+sarcasm_flag:
+  values: [yes, no, ambiguous]
+  rules:
+    - Conservative. Laughter, emoji or exaggeration alone is not sarcasm.
+    - yes requires evidence_span quoting the ironic wording.
+analytic_layer:
+  values: [substantive, interaction_background, ambiguous]
+  rules:
+    - Decides the theory-analysis denominator; do NOT auto-exclude by
+      emotion_function. A thank-you can be mere politeness or evidence of
+      creator-audience trust; code the layer on content, not category.
+representative:
+  type: boolean
+  definition: Suitable as a representative quote on the cloud map
+    (concrete situation + emotion, not mere agreement).
+evidence_span:
+  type: string
+  definition: Verbatim substring of the comment supporting the coding.
+reliability:
+  calibration_set: 500 items, model-generated coding; development/calibration
+    only, never reported as independent validation.
+  blind_test: 200-300 new items, human coder blind to LLM output.
+    Report stance kappa, emotion_function kappa, folk_cluster exact-match
+    rate + per-cluster + macro metrics, attribution category and role agreement.
+    Target kappa >= 0.70 for stance and emotion_function; if missed, revise
+    the codebook, do not lower the bar.
