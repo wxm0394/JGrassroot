@@ -3,9 +3,9 @@
  "properties":{
   "external_id":{"type":"string"},"codebook_version":{"type":"string"},
   "topic":{"type":"string"},"cluster_id":{"type":["string","null"]},
-  "stance":{"enum":["批判","辩护","消极接受","中立","不确定"]},
+  "stance":{"enum":["criticism","defense","passive_acceptance","neutral","uncertain"]},
   "attribution":{"type":"string"},
-  "action_intent":{"enum":["吐槽","求助","逃避","动员","其他"]},
+  "action_intent":{"enum":["vent","help_seeking","escape","mobilize","other"]},
   "sarcasm_flag":{"type":"boolean"},
   "evidence_span":{"type":"string","description":"quoted source sentence; must be a substring of text_raw"},
   "model":{"type":"string"},"confidence":{"type":["number","null"]}}}

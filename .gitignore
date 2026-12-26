@@ -1,4 +1,4 @@
-# 永不上 GitHub：真实采集器、原始语料、密钥、哨兵脚本、风控日志
+# Never in this repo: real collectors, raw corpus, keys, sentinel scripts, logs
 data/
 *.db
 *.sqlite*
